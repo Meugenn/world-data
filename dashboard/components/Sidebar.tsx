@@ -4,12 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Overview", icon: "grid" },
-  { href: "/map", label: "Network Map", icon: "map" },
-  { href: "/impact", label: "FTZ Impact", icon: "bar" },
-  { href: "/routes", label: "Trade Routes", icon: "route" },
-  { href: "/cascades", label: "Cascade Scenarios", icon: "alert" },
-  { href: "/opportunities", label: "Opportunities", icon: "signal" },
+  { href: "/west-africa", label: "West Africa Overview", icon: "grid" },
+  { href: "/west-africa/map", label: "Network Map", icon: "map" },
+  { href: "/west-africa/impact", label: "FTZ Impact", icon: "bar" },
+  { href: "/west-africa/routes", label: "Trade Routes", icon: "route" },
+  { href: "/west-africa/cascades", label: "Cascade Scenarios", icon: "alert" },
+  { href: "/west-africa/opportunities", label: "Opportunities", icon: "signal" },
 ];
 
 function NavIcon({ icon }: { icon: string }) {

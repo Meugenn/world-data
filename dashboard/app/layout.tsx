@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Sidebar } from "@/components/Sidebar";
+import { TabNavigation } from "@/components/TabNavigation";
 
 const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
@@ -10,8 +11,8 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "West Africa FTZ Network",
-  description: "Network analysis dashboard for West African Free Trade Zone infrastructure",
+  title: "Unified Data Dashboard",
+  description: "Global data visualization dashboard with regional insights",
 };
 
 export default function RootLayout({
@@ -23,7 +24,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${jetbrains.variable} antialiased`}>
         <Sidebar />
-        <main className="main-content">{children}</main>
+        <main className="main-content">
+          <TabNavigation />
+          {children}
+        </main>
       </body>
     </html>
   );
